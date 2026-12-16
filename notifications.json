@@ -1,0 +1,17 @@
+{
+  "active": true,
+  "id": "community-01",
+  "image": "https://cvkarchive-data.vercel.app/assets/images/logobanner/CvK_Presence_New.png",
+  "buttons": [
+    { "tr": "Discord’a katıl", "en": "Join Discord", "url": "https://discord.com/invite/bUZ2hDZ79Z" },
+    { "tr": "CvK Archive’ı aç", "en": "Open CvK Archive", "url": "https://cvkarchive.netlify.app/" }
+  ],
+  "tr": {
+    "title": "CvK topluluğuna katıl",
+    "body": "Önerilerini paylaşmak ve yeni özelliklerden haberdar olmak için **Discord sunucumuza** katıl.\n\n### Toplulukta seni neler bekliyor?\n\n- Yeni sürüm duyuruları\n- Öneri ve geri bildirimler"
+  },
+  "en": {
+    "title": "Join the CvK community",
+    "body": "Join **our Discord server** to share ideas and hear about new features.\n\n### What’s inside?\n\n- Release announcements\n- Suggestions and feedback"
+  }
+}
