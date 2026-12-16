@@ -1,6 +1,6 @@
 {
   "active": true,
-  "id": "community-01",
+  "id": "community-02",
   "image": "https://cvkarchive-data.vercel.app/assets/images/logobanner/CvK_Presence_New.png",
   "buttons": [
     { "tr": "Discord’a katıl", "en": "Join Discord", "url": "https://discord.com/invite/bUZ2hDZ79Z" },
