@@ -1,7 +1,7 @@
 {
   "active": true,
   "id": "community-02",
-  "image": "https://cvkarchive-data.vercel.app/assets/images/logobanner/CvK_Presence_New.png",
+  "image": "https://cvkarchive-data.vercel.app/assets/images/logobanner/logo.webp",
   "buttons": [
     { "tr": "Discord’a katıl", "en": "Join Discord", "url": "https://discord.com/invite/bUZ2hDZ79Z" },
     { "tr": "CvK Archive’ı aç", "en": "Open CvK Archive", "url": "https://cvkarchive.netlify.app/" }
